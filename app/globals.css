@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-amber: #f8a000;
+  --color-brand-wine: #881e3b;
+  --color-brand-coral: #b63c50;
+  --color-brand-gold: #f6c771;
+  --color-brand-cream: #fbf7ef;
+  --font-sans: var(--font-geist-sans);
+}
