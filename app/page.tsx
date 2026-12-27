@@ -305,7 +305,7 @@ export default function Page() {
               <strong className={`${display} block text-xl font-bold tracking-wider text-[#D49B2A]`}>BRAVA BURGER</strong>
               <p>Ferro quente, carne brava.</p>
             </div>
-            <p><strong className="block text-[#F2E8DA]">Balcão e entrega</strong>Rua Exemplo, 123 (trocar)<br />Entrega local {brl(DELIVERY)} ou retirada</p>
+            <p><strong className="block text-[#F2E8DA]">Balcão e entrega</strong>Av. Sete de Setembro, 1420 — Centro. (trocar)<br />Entrega local {brl(DELIVERY)} ou retirada</p>
             <p><strong className="block text-[#F2E8DA]">Horário</strong>Terça a domingo, 18h30 às 23h30<br />WhatsApp (53) 99999-9999</p>
           </div>
           <div className={`${wrap} relative z-10 mt-16 border-t border-[#D49B2A]/25 pt-10`}>
