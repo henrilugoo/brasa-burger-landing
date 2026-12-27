@@ -226,7 +226,7 @@ export default function Page() {
           <div className={`${wrap} flex min-h-[76px] items-center justify-between`}>
             <a href="#inicio" className="flex min-h-11 items-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/logo-navbar.png" alt="Brava Burger" className="h-9 md:h-11 w-auto object-contain" />
+              <img src="/logo-navbar.png" alt="Brava Burger" className="h-9 md:h-11 w-auto object-contain mix-blend-lighten" />
             </a>
             <nav className="hidden gap-9 text-sm font-semibold md:flex">{nav}</nav>
             <Btn onClick={() => setOpen(true)} className="bg-[#D49B2A] text-[#28060C] transition-colors hover:bg-[#B8821E]">Pedir agora</Btn>
@@ -299,7 +299,7 @@ export default function Page() {
 
         <footer id="onde" className="relative overflow-hidden bg-[#28060C] pb-16 pt-20 text-sm leading-7 text-[#F2E8DA]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo-brava.png" alt="" aria-hidden="true" className="pointer-events-none select-none absolute -right-12 -bottom-16 w-[420px] md:w-[520px] opacity-[0.07] mix-blend-lighten object-contain" />
+          <img src="/logo-brava.png" alt="" aria-hidden="true" className="pointer-events-none select-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[380px] md:w-[480px] opacity-[0.08] mix-blend-lighten object-contain" />
           <div className={`${wrap} relative z-10 grid gap-10 md:grid-cols-3`}>
             <div className="space-y-3">
               <strong className={`${display} block text-xl font-bold tracking-wider text-[#D49B2A]`}>BRAVA BURGER</strong>
