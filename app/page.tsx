@@ -94,7 +94,7 @@ function Smoke() {
           g.addColorStop(0, `rgba(250,245,238,${0.11 * fade})`);
           g.addColorStop(1, "rgba(250,245,238,0)");
           ctx.fillStyle = g;
-        } else ctx.fillStyle = `rgba(212,155,42,${fade})`;
+        } else ctx.fillStyle = `rgba(242,232,218,${fade})`;
         ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
       }
     };
@@ -131,7 +131,7 @@ function Hero() {
           <motion.div aria-hidden style={{ y: textY }} className={`${display} absolute inset-0 flex select-none flex-col justify-center text-[42vw] leading-[.9] tracking-tight text-[#F2E8DA] md:text-[min(30vw,310px)]`}>
             {[0, 1].map((i) => <span key={i}>BRAVA</span>)}
           </motion.div>
-          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(circle,rgb(212_155_42/.25),rgb(184_130_30/.12)_28%,transparent_56%)]" />
+          <div aria-hidden className="absolute inset-0 bg-[radial-gradient(circle,rgb(242_232_218/.12),rgb(61_11_20/.2)_28%,transparent_56%)]" />
           <Smoke />
           <div aria-hidden className="absolute bottom-3 z-[1] h-11 w-3/5 max-w-sm rounded-full bg-[#28060C]/55 blur-2xl" />
           <motion.div style={{ scale, rotate, y: burgerY }} className="relative z-[2] w-[min(88vw,540px)]">
@@ -220,13 +220,13 @@ export default function Page() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <style>{`html{scroll-behavior:smooth}section,footer{scroll-margin-top:76px}:focus-visible{outline:2px solid #D49B2A;outline-offset:3px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}`}</style>
+      <style>{`html{scroll-behavior:smooth}section,footer{scroll-margin-top:76px}:focus-visible{outline:2px solid #23090E;outline-offset:3px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}`}</style>
       <div inert={open} className="bg-[#FAF5EE] text-[#23090E]">
         <header className="sticky top-0 z-20 border-b border-[#D49B2A]/25 backdrop-blur-md bg-[#3D0B14]/95 text-[#FAF5EE]">
           <div className={`${wrap} flex min-h-[76px] items-center justify-between`}>
             <a href="#inicio" className="flex min-h-11 items-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/logo-brava.png" alt="Brava Burger" className="h-12 w-auto object-contain rounded-lg" />
+              <img src="/logo-navbar.png" alt="Brava Burger" className="h-9 md:h-11 w-auto object-contain" />
             </a>
             <nav className="hidden gap-9 text-sm font-semibold md:flex">{nav}</nav>
             <Btn onClick={() => setOpen(true)} className="bg-[#D49B2A] text-[#28060C] transition-colors hover:bg-[#B8821E]">Pedir agora</Btn>
@@ -297,17 +297,18 @@ export default function Page() {
 
         </main>
 
-        <footer id="onde" className="bg-[#28060C] pb-16 pt-20 text-sm leading-7 text-[#F2E8DA]">
-          <div className={`${wrap} grid gap-10 md:grid-cols-3`}>
+        <footer id="onde" className="relative overflow-hidden bg-[#28060C] pb-16 pt-20 text-sm leading-7 text-[#F2E8DA]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo-brava.png" alt="" aria-hidden="true" className="pointer-events-none select-none absolute -right-12 -bottom-16 w-[420px] md:w-[520px] opacity-[0.07] mix-blend-lighten object-contain" />
+          <div className={`${wrap} relative z-10 grid gap-10 md:grid-cols-3`}>
             <div className="space-y-3">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/logo-brava.png" alt="Brava Burger" className="h-12 w-auto object-contain rounded-lg" />
+              <strong className={`${display} block text-xl font-bold tracking-wider text-[#D49B2A]`}>BRAVA BURGER</strong>
               <p>Ferro quente, carne brava.</p>
             </div>
-            <p><strong className="block text-[#D49B2A]">Balcão e entrega</strong>Rua Exemplo, 123 (trocar)<br />Entrega local {brl(DELIVERY)} ou retirada</p>
-            <p><strong className="block text-[#D49B2A]">Horário</strong>Terça a domingo, 18h30 às 23h30<br />WhatsApp (53) 99999-9999</p>
+            <p><strong className="block text-[#F2E8DA]">Balcão e entrega</strong>Rua Exemplo, 123 (trocar)<br />Entrega local {brl(DELIVERY)} ou retirada</p>
+            <p><strong className="block text-[#F2E8DA]">Horário</strong>Terça a domingo, 18h30 às 23h30<br />WhatsApp (53) 99999-9999</p>
           </div>
-          <div className={`${wrap} mt-16 border-t border-[#D49B2A]/25 pt-10`}>
+          <div className={`${wrap} relative z-10 mt-16 border-t border-[#D49B2A]/25 pt-10`}>
             <h2 className={`${display} max-w-4xl text-4xl uppercase leading-[1.05] tracking-tight text-[#D49B2A] md:text-6xl`}>O RESPEITO PELA BRASA EM CADA MORDIDA.</h2>
             <p className="mt-4 max-w-2xl text-base leading-7 text-[#F2E8DA]">Blend 100% Angus moído diariamente e selado na brasa sob pedido.</p>
             <p className="mt-10 border-t border-[#D49B2A]/25 pt-6 text-xs text-[#F2E8DA]">© Brava Burger. Todos os direitos reservados.</p>
@@ -354,7 +355,7 @@ export default function Page() {
                 <p className="font-normal">Itens {brl(subtotal)} + entrega {brl(fee)}</p>
                 <p className={`${display} text-3xl text-[#D49B2A]`}>Total {brl(total)}</p>
                 {error && <p role="alert" className="text-[#3D0B14]">⚠ {error}</p>}
-                <motion.a whileTap={{ scale: 0.96 }} href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer" onClick={(e) => { const problem = validate(); setError(problem); if (problem) e.preventDefault(); }} className="flex min-h-14 items-center justify-center rounded-full bg-[#D49B2A] text-base font-extrabold text-[#28060C] transition-colors hover:bg-[#B8821E] hover:shadow-[0_8px_20px_-8px_rgb(61_11_20/.1)]">Enviar pedido no WhatsApp</motion.a>
+                <motion.a whileTap={{ scale: 0.96 }} href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer" onClick={(e) => { const problem = validate(); setError(problem); if (problem) e.preventDefault(); }} className="flex min-h-14 items-center justify-center rounded-full bg-[#3D0B14] text-base font-extrabold text-[#FAF5EE] transition-colors hover:bg-[#28060C] hover:shadow-[0_8px_20px_-8px_rgb(61_11_20/.1)]">Enviar pedido no WhatsApp</motion.a>
               </div>
             </motion.aside>
           </div>
