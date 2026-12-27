@@ -1,10 +1,13 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-brand-amber: #f8a000;
-  --color-brand-wine: #881e3b;
-  --color-brand-coral: #b63c50;
-  --color-brand-gold: #f6c771;
-  --color-brand-cream: #fbf7ef;
+  --color-brand-wine: #3d0b14;
+  --color-brand-wine-deep: #28060c;
+  --color-brand-gold: #d49b2a;
+  --color-brand-gold-hover: #b8821e;
+  --color-brand-cream: #faf5ee;
+  --color-brand-cream-deep: #f2e8da;
+  --color-brand-ink: #23090e;
+  --color-brand-muted: #5c3a40;
   --font-sans: var(--font-geist-sans);
 }
